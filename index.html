@@ -1919,7 +1919,7 @@
         '[나의 주거 라이프스타일 테스트]',
         ...topDims.slice(0,3).map(x=>`중요하게 생각한 조건: ${DATA.axes[x].name} ${s[x]}점`),
         ...ranked.slice(0,2).map((x,i)=>`${i+1}순위: ${x.name}`),
-        '※ 출판 기획물의 선호 탐색 결과이며 전문 진단이 아닙니다.'
+        '※ 선호 탐색 결과이며 전문 진단이 아닙니다.'
       ].join('\n');
       try{ await navigator.clipboard.writeText(summary); toast('결과 요약을 복사했습니다'); }
       catch(e){ showText('결과 요약',summary); }
